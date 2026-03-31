@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" fill="none">
+  <path d="M76 114c12-22 14-43 8-62" stroke="#74c466" stroke-width="3" stroke-linecap="round"/>
+  <path d="M128 130c10-24 9-45 1-66" stroke="#73b6ff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M176 118c8-24 5-46-4-66" stroke="#f7b56e" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="84" cy="62" rx="28" ry="34" fill="#95e581"/>
+  <ellipse cx="84" cy="62" rx="28" ry="34" fill="url(#g1)" fill-opacity=".55"/>
+  <ellipse cx="132" cy="74" rx="27" ry="33" fill="#89ccff"/>
+  <ellipse cx="132" cy="74" rx="27" ry="33" fill="url(#g2)" fill-opacity=".48"/>
+  <ellipse cx="180" cy="64" rx="26" ry="32" fill="#ffcb8e"/>
+  <ellipse cx="180" cy="64" rx="26" ry="32" fill="url(#g3)" fill-opacity=".44"/>
+  <circle cx="74" cy="52" r="5" fill="#fff" opacity=".45"/>
+  <circle cx="123" cy="64" r="5" fill="#fff" opacity=".45"/>
+  <circle cx="171" cy="54" r="5" fill="#fff" opacity=".45"/>
+  <defs>
+    <linearGradient id="g1" x1="56" y1="26" x2="112" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="105" y1="42" x2="158" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="154" y1="32" x2="206" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
