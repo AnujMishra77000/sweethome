@@ -1,8 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { contactItems, footerLinks, schoolName } from "@/data/site-data";
 
+import { BrandMark } from "../ui/brand-mark";
 import { Container } from "../ui/container";
 
 export const Footer = () => {
@@ -13,17 +13,8 @@ export const Footer = () => {
       <Container className="relative z-10 pb-8">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1.1fr]">
           <div>
-            <div className="inline-flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-card">
-              <div className="relative h-24 w-[280px] sm:h-28 sm:w-[340px]">
-                <Image
-                  src="/images/logo-premium.png"
-                  alt={`${schoolName} logo`}
-                  fill
-                  quality={100}
-                  className="object-contain object-left drop-shadow-[0_2px_6px_rgba(15,23,42,0.14)]"
-                  sizes="(max-width: 640px) 280px, 340px"
-                />
-              </div>
+            <div className="inline-flex items-center rounded-2xl border border-sky-100 bg-gradient-to-br from-white via-[#f7ffef] to-[#eff9ff] px-5 py-4 shadow-card">
+              <BrandMark />
             </div>
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-600">
               We create a warm, secure, and inspiring preschool journey where children develop confidence, curiosity,
@@ -66,7 +57,9 @@ export const Footer = () => {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-leaf-100 pt-5 text-xs text-slate-500 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} {schoolName}. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} {schoolName}. All rights reserved.
+          </p>
           <p>Designed for joyful early education experiences.</p>
         </div>
       </Container>

@@ -20,16 +20,6 @@ export const PageHero = ({ badge, title, description, image }: PageHeroProps) =>
           <div className="absolute inset-0 bg-hero-glow" />
           <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-leaf-900/20 to-transparent" />
 
-          <div className="pointer-events-none absolute -left-8 top-8 hidden h-20 w-28 md:block">
-            <Image src="/images/decor/leaf-spray.svg" alt="" fill className="object-contain opacity-85" sizes="112px" />
-          </div>
-          <div className="pointer-events-none absolute -right-5 top-6 hidden h-24 w-24 lg:block">
-            <Image src="/images/decor/flower-spray.svg" alt="" fill className="object-contain opacity-80" sizes="96px" />
-          </div>
-          <div className="pointer-events-none absolute -left-8 bottom-2 hidden h-28 w-20 xl:block">
-            <Image src="/images/decor/tree-cartoon.svg" alt="" fill className="object-contain opacity-75" sizes="80px" />
-          </div>
-
           <div className="relative px-6 py-14 sm:px-10 sm:py-20 lg:px-14">
             <span className="sun-chip">{badge}</span>
             <h1 className="mt-4 max-w-4xl font-heading text-4xl leading-[1.08] text-white drop-shadow-[0_6px_18px_rgba(0,0,0,0.36)] sm:text-5xl lg:text-6xl">

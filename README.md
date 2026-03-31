@@ -1,4 +1,4 @@
-# Little Canopy Preschool Frontend
+# Sweet Second Home Pre-School Frontend
 
 Premium preschool website frontend built with Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion, Swiper.js, and Lottie.
 

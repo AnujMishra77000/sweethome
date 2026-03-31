@@ -26,7 +26,7 @@ export default function ContactPage() {
         badge="Contact Us"
         title="We Would Love to Hear From You"
         description="Reach out for admissions support, class details, school visits, and parent assistance."
-        image="/images/hero/hero-04-nature-lesson.jpg"
+        image="/images/client/240_F_1079074316_wjg2U2HjOOuA5Jg6DnHwAtWN9Qf1X3uF.jpg"
       />
 
       <section className="section-shell kid-bg-shell kid-bg-meadow kid-scene-learning pt-6 sm:pt-8">
@@ -86,7 +86,7 @@ export default function ContactPage() {
             <SectionHeading
               eyebrow="Campus Map"
               title="Visit Our Preschool"
-              description="Plan your route for a school tour and parent interaction session."
+              description="Runwal Garden-City, R-Gallaria Ground Floor, Thrive PreSchool. Plan your route for a school tour and parent interaction session."
               align="center"
             />
           </Reveal>
@@ -94,8 +94,8 @@ export default function ContactPage() {
             <div className="section-card overflow-hidden p-3 sm:p-4">
               <div className="overflow-hidden rounded-2xl border border-leaf-100">
                 <iframe
-                  title="Little Canopy Preschool Map"
-                  src="https://maps.google.com/maps?q=Runwal%20Garden%20City%20R-gallaria%2C%20Domivli%20East%20Thane%20421204&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  title="Campus Location Map"
+                  src="https://maps.google.com/maps?q=Runwal%20Garden-City%2C%20R-Gallaria%20Ground%20Floor%2C%20Thrive%20PreSchool&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   loading="lazy"
                   className="h-[380px] w-full sm:h-[430px]"
                 />

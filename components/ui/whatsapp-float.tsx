@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-const whatsappIntl = "918850137707";
+const whatsappIntl = "919619824961";
 
 export const WhatsAppFloat = () => {
   return (

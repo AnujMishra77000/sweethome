@@ -10,7 +10,7 @@ export const MapSection = () => {
           <SectionHeading
             eyebrow="Location"
             title="Find Our Campus"
-            description="Conveniently located in a family-friendly neighborhood with easy access by road."
+            description="Runwal Garden-City, R-Gallaria Ground Floor, Thrive PreSchool. Easy access by road with secure drop-off zones."
             align="center"
           />
         </Reveal>
@@ -19,8 +19,8 @@ export const MapSection = () => {
           <div className="section-card overflow-hidden p-3 sm:p-4">
             <div className="overflow-hidden rounded-2xl border border-leaf-100">
               <iframe
-                title="Little Canopy Preschool Location"
-                src="https://maps.google.com/maps?q=Runwal%20Garden%20City%20R-gallaria%2C%20Domivli%20East%20Thane%20421204&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                title="Campus Location Map"
+                src="https://maps.google.com/maps?q=Runwal%20Garden-City%2C%20R-Gallaria%20Ground%20Floor%2C%20Thrive%20PreSchool&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 className="h-[380px] w-full sm:h-[430px]"
               />

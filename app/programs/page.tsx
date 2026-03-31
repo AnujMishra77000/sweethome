@@ -28,7 +28,7 @@ export default function ProgramsPage() {
         badge="Our Programs"
         title="Thoughtfully Designed Classes for Early Learners"
         description="Each program blends structure, creativity, and emotional support to help children become confident school-ready learners."
-        image="/images/hero/hero-02-classroom.jpg"
+        image="/images/client/photo-1567746455504-cb3213f8f5b8.avif"
       />
 
       <section className="section-shell kid-bg-shell kid-bg-meadow kid-scene-learning pt-6 sm:pt-8">

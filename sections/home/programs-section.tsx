@@ -8,7 +8,7 @@ import { programs } from "@/data/site-data";
 
 export const ProgramsSection = () => {
   return (
-    <section id="programs" className="section-shell kid-bg-shell kid-bg-sky kid-scene-learning">
+    <section id="programs" className="section-shell kid-bg-shell kid-bg-safari">
       <Container>
         <Reveal>
           <SectionHeading

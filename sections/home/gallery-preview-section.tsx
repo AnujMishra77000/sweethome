@@ -9,16 +9,6 @@ import { galleryItems } from "@/data/site-data";
 export const GalleryPreviewSection = () => {
   return (
     <section id="gallery" className="section-shell kid-bg-shell kid-bg-meadow kid-scene-playful">
-      <div className="pointer-events-none absolute -right-3 top-16 hidden h-24 w-36 xl:block">
-        <Image
-          src="/images/hero/hero-05-jungle-cartoon.jpg"
-          alt=""
-          fill
-          className="rounded-2xl object-cover opacity-90 shadow-soft"
-          sizes="144px"
-        />
-      </div>
-
       <Container>
         <Reveal>
           <SectionHeading

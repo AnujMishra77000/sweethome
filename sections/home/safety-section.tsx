@@ -32,7 +32,7 @@ export const SafetySection = () => {
             <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white p-4 shadow-soft">
               <div className="relative h-[420px] overflow-hidden rounded-[1.5rem]">
                 <Image
-                  src="/images/curated/safety-campus.svg"
+                  src="/images/client/day-care-center-7355022_1280.jpg"
                   alt="Safe and clean preschool classroom"
                   fill
                   className="object-cover"

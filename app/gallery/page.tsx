@@ -17,8 +17,8 @@ export default function GalleryPage() {
       <PageHero
         badge="Photo Gallery"
         title="Moments of Learning, Laughter, and Growth"
-        description="Browse life at Little Canopy through classroom stories, outdoor exploration, celebrations, and creative projects."
-        image="/images/hero/hero-05-jungle-cartoon.jpg"
+        description="Browse life at Thrive Pre-School through classroom stories, outdoor exploration, celebrations, and creative projects."
+        image="/images/client/day-care-center-7355023_1280.jpg"
       />
 
       <section className="section-shell kid-bg-shell kid-bg-meadow kid-scene-playful pt-6 sm:pt-8">

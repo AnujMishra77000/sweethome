@@ -21,7 +21,7 @@ export const TestimonialsSection = () => {
           <SectionHeading
             eyebrow="Parent Testimonials"
             title="Families Trust Our Learning Journey"
-            description="Parents choose Little Canopy for its safe environment, transparent communication, and joyful progress in children."
+            description="Parents choose Thrive Pre-School for its safe environment, transparent communication, and joyful progress in children."
             align="center"
           />
         </Reveal>

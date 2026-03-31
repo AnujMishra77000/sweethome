@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import { Container } from "@/components/ui/container";
 import { DynamicIcon } from "@/components/ui/icon-map";
 import { Reveal } from "@/components/ui/reveal";
@@ -9,13 +7,6 @@ import { facilities } from "@/data/site-data";
 export const FacilitiesSection = () => {
   return (
     <section id="facilities" className="section-shell kid-bg-shell kid-bg-garden kid-scene-jungle">
-      <div className="pointer-events-none absolute left-3 top-8 hidden h-16 w-20 lg:block">
-        <Image src="/images/decor/butterfly.svg" alt="" fill className="object-contain opacity-85" sizes="80px" />
-      </div>
-      <div className="pointer-events-none absolute -right-6 bottom-8 hidden h-24 w-24 md:block">
-        <Image src="/images/decor/flower-spray.svg" alt="" fill className="object-contain opacity-80" sizes="96px" />
-      </div>
-
       <Container>
         <Reveal>
           <SectionHeading

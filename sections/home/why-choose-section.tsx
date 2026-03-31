@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import { Container } from "@/components/ui/container";
 import { DynamicIcon } from "@/components/ui/icon-map";
 import { Reveal } from "@/components/ui/reveal";
@@ -9,13 +7,6 @@ import { whyChooseItems } from "@/data/site-data";
 export const WhyChooseSection = () => {
   return (
     <section className="section-shell kid-bg-shell kid-bg-meadow kid-scene-playful">
-      <div className="pointer-events-none absolute -right-8 top-8 hidden h-20 w-28 md:block">
-        <Image src="/images/decor/leaf-spray.svg" alt="" fill className="object-contain opacity-80" sizes="112px" />
-      </div>
-      <div className="pointer-events-none absolute -left-6 bottom-0 hidden h-28 w-20 xl:block">
-        <Image src="/images/decor/tree-cartoon.svg" alt="" fill className="object-contain opacity-75" sizes="80px" />
-      </div>
-
       <Container>
         <Reveal>
           <SectionHeading

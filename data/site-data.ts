@@ -12,7 +12,7 @@ import {
   ValueCard
 } from "@/types/site";
 
-export const schoolName = "Sweet Second Home Pre-School";
+export const schoolName = "Thrive Pre-School";
 
 export const navLinks: NavLinkItem[] = [
   { label: "Home", href: "/" },
@@ -25,53 +25,53 @@ export const navLinks: NavLinkItem[] = [
 export const heroSlides: HeroSlide[] = [
   {
     id: "slide-1",
-    badge: "Nature Discovery Program",
+    badge: "Green Learning Campus",
     title: "Learning in Nature, Growing with Joy",
     description:
       "A calm, child-safe preschool where outdoor wonder, curiosity, and early skills bloom together every day.",
-    image: "/images/hero/hero-01-nature.avif",
+    image: "/images/client/240_F_1807642280_Y7lCUAev2XHzz0rZ3xemUmbJwYbPNJH6.jpg",
     primaryCta: { label: "Book a Visit", href: "#enquiry" },
     secondaryCta: { label: "Explore Programs", href: "/programs" }
   },
   {
     id: "slide-2",
-    badge: "Activity-Rich Classrooms",
-    title: "Hands-On Learning with Caring Teachers",
+    badge: "Caring Classrooms",
+    title: "Warm Teachers, Happy Little Learners",
     description:
-      "Children build confidence through playful activities, guided routines, and meaningful one-to-one attention.",
-    image: "/images/hero/hero-02-classroom.jpg",
+      "Children build confidence through joyful routines, guided play, and meaningful one-to-one attention.",
+    image: "/images/client/240_F_739542545_G0Vq0ERJHWDwoBgnKsa8U7FXTOiQivjP.jpg",
     primaryCta: { label: "Admission Details", href: "/admissions" },
     secondaryCta: { label: "Meet Our Team", href: "#teachers" }
   },
   {
     id: "slide-3",
-    badge: "Parent-Friendly Admissions",
-    title: "Simple Preschool Enrollment, Step by Step",
+    badge: "Playful Discovery",
+    title: "Hands-On Learning in Safe Spaces",
     description:
-      "From first enquiry to classroom readiness, we support parents with clear guidance and transparent communication.",
-    image: "/images/hero/hero-03-enrollment.jpg",
-    primaryCta: { label: "Start Enquiry", href: "/admissions#enquiry" },
-    secondaryCta: { label: "Talk to Admissions", href: "/contact" }
-  },
-  {
-    id: "slide-4",
-    badge: "Outdoor Learning Moments",
-    title: "Where Exploration Builds Strong Foundations",
-    description:
-      "Nature-themed play, storytelling, and sensory activities help children learn with confidence and creativity.",
-    image: "/images/hero/hero-04-nature-lesson.jpg",
+      "Bright activity corners, sensory play, and teacher-guided discovery keep learning hands-on and engaging.",
+    image: "/images/client/premium_photo-1726873245435-52342039361e.avif",
     primaryCta: { label: "See Facilities", href: "#facilities" },
     secondaryCta: { label: "View Gallery", href: "/gallery" }
   },
   {
-    id: "slide-5",
-    badge: "Jungle Friends Theme",
-    title: "A Playful World Full of Trees, Animals, and Wonder",
+    id: "slide-4",
+    badge: "Admission Support",
+    title: "Simple, Parent-Friendly Enrollment",
     description:
-      "Our joyful jungle-inspired environment keeps little learners engaged, safe, and excited to come every morning.",
-    image: "/images/hero/hero-05-jungle-cartoon.jpg",
+      "From first enquiry to classroom readiness, we keep admissions clear, supportive, and parent-friendly.",
+    image: "/images/client/day-care-center-7355025_1280.jpg",
+    primaryCta: { label: "Start Enquiry", href: "/admissions#enquiry" },
+    secondaryCta: { label: "Talk to Admissions", href: "/contact" }
+  },
+  {
+    id: "slide-5",
+    badge: "Outdoor Exploration",
+    title: "Nature Moments that Spark Curiosity",
+    description:
+      "Nature walks, garden corners, and open-air play help children grow curious, calm, and connected.",
+    image: "/images/client/day-care-center-7355023_1280.jpg",
     primaryCta: { label: "Book a School Tour", href: "/admissions#enquiry" },
-    secondaryCta: { label: "Contact Us", href: "/contact" }
+    secondaryCta: { label: "Discover Activities", href: "#activities" }
   }
 ];
 
@@ -91,7 +91,7 @@ export const aboutCards: ValueCard[] = [
   {
     title: "Our Values",
     description:
-      "Warmth, safety, creativity, respect, and parent partnership shape everything we do at Little Canopy.",
+      "Warmth, safety, creativity, respect, and parent partnership shape everything we do at Thrive Pre-School.",
     icon: "HeartHandshake"
   }
 ];
@@ -137,8 +137,7 @@ export const programs: ProgramCard[] = [
     description:
       "A gentle first-school experience with sensory play, rhythm, and social interaction.",
     highlights: ["Circle time", "Music & movement", "Storytelling basics"],
-    image:
-      "/images/curated/program-1.svg"
+    image: "/images/client/premium_photo-1726873245435-52342039361e.avif"
   },
   {
     id: "nursery",
@@ -147,8 +146,7 @@ export const programs: ProgramCard[] = [
     description:
       "Language-rich and playful sessions that build communication, creativity, and confidence.",
     highlights: ["Pre-literacy", "Fine motor practice", "Theme-based learning"],
-    image:
-      "/images/curated/program-2.svg"
+    image: "/images/client/240_F_739542545_G0Vq0ERJHWDwoBgnKsa8U7FXTOiQivjP.jpg"
   },
   {
     id: "junior-kg",
@@ -157,8 +155,7 @@ export const programs: ProgramCard[] = [
     description:
       "Structured playful learning to strengthen foundational numeracy and social skills.",
     highlights: ["Phonics readiness", "Activity worksheets", "Confidence building"],
-    image:
-      "/images/curated/program-3.svg"
+    image: "/images/client/day-care-center-7355022_1280.jpg"
   },
   {
     id: "senior-kg",
@@ -167,8 +164,7 @@ export const programs: ProgramCard[] = [
     description:
       "School-readiness curriculum with problem solving, creativity, and communication focus.",
     highlights: ["Numeracy growth", "Reading readiness", "Leadership habits"],
-    image:
-      "/images/curated/program-4.svg"
+    image: "/images/client/240_F_739542545_G0Vq0ERJHWDwoBgnKsa8U7FXTOiQivjP.jpg"
   },
   {
     id: "daycare",
@@ -177,8 +173,7 @@ export const programs: ProgramCard[] = [
     description:
       "A safe, nurturing extension with guided play, rest routines, and supervised care.",
     highlights: ["Comfort routines", "Healthy snack time", "Homework support"],
-    image:
-      "/images/curated/program-5.svg"
+    image: "/images/client/240_F_1079074361_NzZFhWPppLjTkz85NEosvZweuySiF5Pu.jpg"
   }
 ];
 
@@ -247,43 +242,37 @@ export const activities: ActivityCard[] = [
   {
     title: "Little Jungle Carnival",
     description: "Annual costume and culture celebration with songs, skits, and parent participation.",
-    image:
-      "/images/curated/activity-1.svg",
+    image: "/images/client/day-care-center-7355023_1280.jpg",
     tag: "Annual Event"
   },
   {
     title: "Sports & Splash Day",
     description: "Fun races, obstacle play, and movement games that build teamwork and stamina.",
-    image:
-      "/images/curated/activity-2.svg",
+    image: "/images/client/day-care-center-7355022_1280.jpg",
     tag: "Outdoor"
   },
   {
     title: "Art & Craft Studio",
     description: "Hands-on sessions for painting, clay, collage, and festive craft projects.",
-    image:
-      "/images/curated/activity-3.svg",
+    image: "/images/client/premium_photo-1726873245435-52342039361e.avif",
     tag: "Creative"
   },
   {
     title: "Storytelling Circle",
     description: "Interactive storytelling with puppets, props, and expressive role play.",
-    image:
-      "/images/curated/activity-4.svg",
+    image: "/images/client/240_F_928530992_QyEF0GtqYJVnWkuy8J4kzudy1vmCE17v.jpg",
     tag: "Language"
   },
   {
     title: "Festival Weeks",
     description: "Seasonal celebrations that introduce cultural values and joyful traditions.",
-    image:
-      "/images/curated/activity-5.svg",
+    image: "/images/client/240_F_1079074361_NzZFhWPppLjTkz85NEosvZweuySiF5Pu.jpg",
     tag: "Celebration"
   },
   {
     title: "Garden Explorers",
     description: "Children plant, water, and observe nature while learning responsibility.",
-    image:
-      "/images/curated/activity-6.svg",
+    image: "/images/client/240_F_1807642280_Y7lCUAev2XHzz0rZ3xemUmbJwYbPNJH6.jpg",
     tag: "Nature"
   }
 ];
@@ -293,85 +282,73 @@ export const galleryItems: GalleryItem[] = [
     id: "g1",
     title: "Storytime smiles",
     category: "Classroom",
-    image:
-      "/images/curated/gallery-1.svg"
+    image: "/images/client/240_F_1807642280_Y7lCUAev2XHzz0rZ3xemUmbJwYbPNJH6.jpg"
   },
   {
     id: "g2",
     title: "Nature walk",
     category: "Outdoor",
-    image:
-      "/images/curated/gallery-2.svg"
+    image: "/images/client/day-care-center-7355023_1280.jpg"
   },
   {
     id: "g3",
     title: "Color splash craft",
     category: "Art",
-    image:
-      "/images/curated/gallery-3.svg"
+    image: "/images/client/premium_photo-1726873245435-52342039361e.avif"
   },
   {
     id: "g4",
     title: "Annual day stage",
     category: "Events",
-    image:
-      "/images/curated/gallery-4.svg"
+    image: "/images/client/240_F_1079074361_NzZFhWPppLjTkz85NEosvZweuySiF5Pu.jpg"
   },
   {
     id: "g5",
     title: "Learning corner",
     category: "Classroom",
-    image:
-      "/images/curated/gallery-5.svg"
+    image: "/images/client/240_F_928530992_QyEF0GtqYJVnWkuy8J4kzudy1vmCE17v.jpg"
   },
   {
     id: "g6",
     title: "Butterfly garden time",
     category: "Outdoor",
-    image:
-      "/images/curated/gallery-6.svg"
+    image: "/images/client/240_F_399682459_3p2vpk27KWZUr9GsZV2TwonbkWwp0UVu.jpg"
   },
   {
     id: "g7",
     title: "Clay modeling",
     category: "Art",
-    image:
-      "/images/curated/gallery-7.svg"
+    image: "/images/client/day-care-center-7355022_1280.jpg"
   },
   {
     id: "g8",
     title: "Graduation celebration",
     category: "Events",
-    image:
-      "/images/curated/gallery-8.svg"
+    image: "/images/client/240_F_1807642280_Y7lCUAev2XHzz0rZ3xemUmbJwYbPNJH6.jpg"
   },
   {
     id: "g9",
     title: "Circle learning",
     category: "Classroom",
-    image:
-      "/images/curated/gallery-9.svg"
+    image: "/images/client/240_F_739542545_G0Vq0ERJHWDwoBgnKsa8U7FXTOiQivjP.jpg"
   },
   {
     id: "g10",
     title: "Outdoor free play",
     category: "Outdoor",
-    image:
-      "/images/curated/gallery-10.svg"
+    image: "/images/client/240_F_1079074316_wjg2U2HjOOuA5Jg6DnHwAtWN9Qf1X3uF.jpg"
   },
   {
     id: "g11",
     title: "Rainbow painting",
     category: "Art",
-    image:
-      "/images/curated/gallery-11.svg"
+    image: "/images/client/day-care-center-7355025_1280.jpg"
   },
   {
     id: "g12",
     title: "Family participation day",
     category: "Events",
-    image:
-      "/images/curated/gallery-12.svg"
+    image: "/images/client/240_F_739542545_G0Vq0ERJHWDwoBgnKsa8U7FXTOiQivjP.jpg"
   }
 ];
 
@@ -380,29 +357,25 @@ export const teachers: TeamMember[] = [
     name: "Aarohi Sharma",
     role: "Early Years Lead",
     bio: "Specializes in play-based literacy and social-emotional learning for foundational years.",
-    image:
-      "/images/curated/teacher-1.svg"
+    image: "/images/client/240_F_1567613672_MkqmNOszqp7UpFgeJHQLGuw62A6ymOBG.jpg"
   },
   {
     name: "Meera Joseph",
     role: "Nursery Mentor",
     bio: "Known for nurturing communication and confidence through storytelling and expressive play.",
-    image:
-      "/images/curated/teacher-2.svg"
+    image: "/images/client/240_F_604881787_UEempy7DSbgC5NUWT1FWhG5OzkgAkfsm.jpg"
   },
   {
     name: "Ridhima Patel",
     role: "Creative Arts Educator",
     bio: "Leads art, movement, and festival projects that encourage imagination and teamwork.",
-    image:
-      "/images/curated/teacher-3.svg"
+    image: "/images/client/240_F_1567613672_MkqmNOszqp7UpFgeJHQLGuw62A6ymOBG.jpg"
   },
   {
     name: "Neha Menon",
     role: "Daycare Coordinator",
     bio: "Ensures smooth care routines, parent communication, and a warm environment after school hours.",
-    image:
-      "/images/curated/teacher-4.svg"
+    image: "/images/client/240_F_604881787_UEempy7DSbgC5NUWT1FWhG5OzkgAkfsm.jpg"
   }
 ];
 
@@ -473,8 +446,8 @@ export const faqs: FaqItem[] = [
 export const contactItems: ContactItem[] = [
   {
     title: "Campus Address",
-    value: "Runwal Garden City R-gallaria",
-    detail: "Domivli East, Thane 421204",
+    value: "Runwal Garden-City, R-Gallaria Ground Floor",
+    detail: "Thrive PreSchool",
     icon: "MapPin"
   },
   {
@@ -486,17 +459,17 @@ export const contactItems: ContactItem[] = [
   },
   {
     title: "Email",
-    value: "hello@littlecanopypreschool.com",
+    value: "hello@sweetsecondhomepreschool.com",
     detail: "We respond within one business day",
     icon: "Mail",
-    href: "mailto:hello@littlecanopypreschool.com"
+    href: "mailto:hello@sweetsecondhomepreschool.com"
   },
   {
     title: "WhatsApp",
-    value: "+91 88501 37707",
+    value: "+91 96198 24961",
     detail: "Quick answers for visit booking on WhatsApp",
     icon: "MessageCircle",
-    href: "https://wa.me/918850137707"
+    href: "https://wa.me/919619824961"
   }
 ];
 

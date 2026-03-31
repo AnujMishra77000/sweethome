@@ -28,7 +28,7 @@ export default function AdmissionsPage() {
         badge="Admissions"
         title="Simple, Parent-Friendly Admission Process"
         description="From school visit to enrollment, our admissions team supports you at every step with complete transparency."
-        image="/images/hero/hero-03-enrollment.jpg"
+        image="/images/client/day-care-center-7355025_1280.jpg"
       />
 
       <section className="section-shell kid-bg-shell kid-bg-meadow kid-scene-learning pt-6 sm:pt-8">

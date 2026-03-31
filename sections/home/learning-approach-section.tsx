@@ -6,7 +6,7 @@ import { learningApproach } from "@/data/site-data";
 
 export const LearningApproachSection = () => {
   return (
-    <section className="section-shell kid-bg-shell kid-bg-sky kid-scene-learning">
+    <section className="section-shell kid-bg-shell kid-bg-sunrise">
       <Container>
         <Reveal>
           <SectionHeading
